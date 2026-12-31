@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Degustê Burguer — Hamburgueria em Jaguaribe-CE | Cardápio e Pedido Online</title>
+<meta name="description" content="Degustê Burguer em Jaguaribe-CE: smash burger artesanal, blend 99g, quinta a domingo das 18h às 23h em frente ao Parque de Exposição, na Rodoviária. Veja o cardápio e peça pelo WhatsApp.">
+<link rel="canonical" href="https://deguste-burguer.edgeone.dev/">
+<meta property="og:title" content="Degustê Burguer — Sabor em cada mordida!">
+<meta property="og:description" content="Smash burger artesanal em Jaguaribe-CE. Cardápio online e pedido direto no WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://deguste-burguer.edgeone.dev/img/triplo.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Degustê Burguer","servesCuisine":"Hambúrguer artesanal","telephone":"+55 88 99649-3367","address":{"@type":"PostalAddress","streetAddress":"Em frente ao Parque de Exposição, Rodoviária","addressLocality":"Jaguaribe","addressRegion":"CE","addressCountry":"BR"},"openingHours":"Th-Su 18:00-23:00","sameAs":["https://www.instagram.com/degusteburgerjaguaribe/"],"url":"https://deguste-burguer.edgeone.dev/"}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --ouro:#d9a521;--ouro2:#f5c542;--ouro-claro:#ffe9a8;
+ --preto:#070503;--fundo:#0b0906;--card:#14110b;--card2:#1a160e;
+ --linha:rgba(217,165,33,.28);--linha-suave:rgba(255,233,168,.12);
+ --texto:#fffaf0;--suave:#cbbd9d;--apagado:#8f8268;
+ --verde:#25d366;
+ --serif:Georgia,'Times New Roman',serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:radial-gradient(900px 500px at 50% -100px,rgba(217,165,33,.16),transparent 60%),var(--fundo);color:var(--texto)}
+a{-webkit-tap-highlight-color:transparent}
+button{font-family:inherit;cursor:pointer}
+button:active{transform:scale(.98)}
+
+/* ---------- topo / capa ---------- */
+.topo{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:680px;margin:0 auto}
+.marca{font-family:var(--serif);font-size:19px;letter-spacing:.14em;text-transform:uppercase}
+.marca b{color:var(--ouro2);font-weight:400}
+.aberto{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ouro-claro);border:1px solid var(--linha);background:rgba(7,5,3,.55);backdrop-filter:blur(8px);padding:8px 13px;border-radius:999px}
+.hero{position:relative;min-height:94svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,5,3,.62),rgba(7,5,3,.12) 38%,rgba(11,9,6,.72) 72%,var(--fundo) 99%)}
+.hero-conteudo{position:relative;z-index:2;padding:24px 22px 40px;width:100%;max-width:680px;margin:0 auto;text-align:left}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--ouro2)}
+.eyebrow::before{content:'';display:inline-block;width:34px;height:1px;background:var(--ouro);vertical-align:middle;margin-right:12px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,13.5vw,76px);line-height:1.02;margin:16px 0 8px}
+h1 em{font-style:italic;color:var(--ouro2)}
+.slogan{font-family:var(--serif);font-style:italic;font-size:clamp(19px,5.5vw,25px);color:var(--ouro-claro)}
+.info{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.info span{font-size:13.5px;font-weight:600;color:var(--suave);border:1px solid var(--linha-suave);background:rgba(20,17,11,.72);backdrop-filter:blur(8px);padding:9px 14px;border-radius:999px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:17px 20px;font-size:16.5px;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-ouro{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;box-shadow:0 14px 34px rgba(217,165,33,.32)}
+.btn-contorno{border:1px solid var(--linha);color:var(--texto);background:rgba(20,17,11,.55);backdrop-filter:blur(8px);margin-top:11px}
+
+/* ---------- cardápio ---------- */
+main{max-width:680px;margin:0 auto;padding:6px 18px 56px}
+.chips{display:flex;gap:9px;margin:26px 0 4px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;text-decoration:none;font-size:14px;font-weight:700;color:var(--suave);border:1px solid var(--linha-suave);padding:10px 18px;border-radius:999px;background:var(--card)}
+.chips a.ativo{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;border-color:transparent}
+.secao{margin-top:40px}
+.secao .eyebrow{font-size:11px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,8vw,40px);margin:10px 0 8px}
+h2 em{font-style:italic;color:var(--ouro2)}
+.regua{width:56px;height:2px;background:linear-gradient(90deg,var(--ouro),transparent);border-radius:2px;margin-bottom:14px}
+.sub{color:var(--suave);font-size:15px;line-height:1.55;margin-bottom:22px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--linha-suave);border-radius:26px;overflow:hidden;margin-bottom:20px;box-shadow:0 22px 44px rgba(0,0,0,.55)}
+.card-foto{position:relative}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.card-foto::after{content:'';position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(180deg,transparent,rgba(10,8,5,.88))}
+.tag{position:absolute;z-index:2;top:14px;right:14px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#1c1300;background:linear-gradient(135deg,var(--ouro2),var(--ouro));padding:7px 12px;border-radius:999px}
+.card-corpo{padding:18px 18px 20px}
+.card h3{font-family:var(--serif);font-weight:400;font-size:25px}
+.card p{color:var(--suave);font-size:14.5px;line-height:1.55;margin:8px 0 18px}
+.linha{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--linha-suave);padding-top:16px}
+.preco{font-family:var(--serif);font-size:24px;color:var(--ouro2);white-space:nowrap}
+.preco small{font-size:13px;color:var(--apagado)}
+.add{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;border:0;font-weight:800;font-size:15px;padding:14px 22px;border-radius:999px;box-shadow:0 10px 24px rgba(217,165,33,.28)}
+.qtd{display:none;align-items:center;gap:6px;border:1px solid var(--linha);border-radius:999px;padding:5px}
+.qtd button{width:38px;height:38px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;font-size:20px;font-weight:900;line-height:1}
+.qtd span{min-width:30px;text-align:center;font-weight:800;font-size:17px}
+.sobre{margin-top:44px;border:1px solid var(--linha);border-radius:26px;padding:26px 22px;background:radial-gradient(420px 200px at 85% 0,rgba(217,165,33,.18),transparent 65%),linear-gradient(160deg,#1c160c,#100d08);line-height:1.65;color:var(--suave)}
+.sobre h2{margin-top:8px}
+.sobre strong{color:var(--texto)}
+
+/* ---------- rodapé ---------- */
+footer{max-width:680px;margin:0 auto;padding:0 18px 160px}
+footer .btn{margin-top:12px}
+.btn-zap{background:linear-gradient(135deg,#2fe673,#1eb856);color:#04150a;box-shadow:0 14px 34px rgba(37,211,102,.26)}
+.btn-insta{border:1px solid var(--linha);color:var(--texto);background:var(--card)}
+.btn-local{border:1px solid var(--linha-suave);color:var(--suave);background:transparent}
+.rodape{text-align:center;color:var(--apagado);font-size:13px;margin-top:28px;line-height:1.8}
+.rodape .marca{font-size:15px;color:var(--suave)}
+
+/* ---------- barra do carrinho ---------- */
+.barra{position:fixed;left:14px;right:14px;bottom:14px;z-index:10;max-width:652px;margin:0 auto;display:none;align-items:center;gap:14px;padding:12px 12px 12px 18px;border-radius:999px;background:rgba(16,13,8,.92);backdrop-filter:blur(14px);border:1px solid var(--linha);box-shadow:0 24px 50px rgba(0,0,0,.7)}
+.barra.visivel{display:flex}
+.sacola{position:relative;font-size:24px;line-height:1}
+.sacola b{position:absolute;top:-9px;right:-11px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;font-size:12px;display:flex;align-items:center;justify-content:center}
+.barra .total{flex:1}
+.barra .total small{display:block;color:var(--apagado);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.barra .total b{font-family:var(--serif);font-weight:400;font-size:23px;color:var(--ouro2)}
+.barra button{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;border:0;font-weight:800;padding:16px 22px;border-radius:999px;font-size:15.5px;white-space:nowrap;box-shadow:0 10px 24px rgba(217,165,33,.3)}
+
+/* ---------- carrinho / checkout ---------- */
+.modal{position:fixed;inset:0;z-index:20;background:rgba(3,2,1,.78);backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center}
+.modal.aberto{display:flex}
+.folha{background:radial-gradient(520px 240px at 90% -40px,rgba(217,165,33,.2),transparent 65%),linear-gradient(180deg,#17130c,#0d0a06);width:100%;max-width:680px;max-height:94svh;overflow:auto;border-radius:30px 30px 0 0;padding:14px 20px 30px;border:1px solid var(--linha);box-shadow:0 -24px 60px rgba(0,0,0,.7)}
+.puxador{width:46px;height:5px;border-radius:99px;background:rgba(255,233,168,.28);margin:2px auto 18px}
+.folha-topo{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.folha-topo h2{margin:6px 0 0;font-size:32px}
+.fechar{flex:none;background:rgba(255,233,168,.08);color:var(--texto);border:1px solid var(--linha-suave);width:42px;height:42px;border-radius:50%;font-size:16px}
+.passos{display:flex;gap:8px;margin:20px 0 6px}
+.passo{flex:1;display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado);border:1px solid var(--linha-suave);border-radius:999px;padding:9px 13px}
+.passo i{font-style:normal;width:22px;height:22px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,233,168,.1);color:var(--suave);font-size:12px}
+.passo.ativo{color:var(--ouro-claro);border-color:var(--linha)}
+.passo.ativo i{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300}
+.bloco{margin-top:24px}
+.bloco-titulo{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro2);margin-bottom:14px}
+.bloco-titulo::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--linha),transparent)}
+.item-carrinho{display:flex;gap:14px;align-items:center;background:rgba(255,250,240,.035);border:1px solid var(--linha-suave);border-radius:20px;padding:12px;margin-bottom:11px}
+.item-carrinho img{width:66px;height:66px;flex:none;object-fit:cover;border-radius:15px;border:1px solid var(--linha-suave)}
+.item-info{flex:1;min-width:0}
+.item-info b{display:block;font-family:var(--serif);font-weight:400;font-size:17.5px;line-height:1.25}
+.item-info small{color:var(--apagado);font-size:13px}
+.item-lado{text-align:right;flex:none}
+.item-lado .valor{font-family:var(--serif);font-size:17px;color:var(--ouro2);display:block;margin-bottom:8px}
+.mini-qtd{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--linha);border-radius:999px;padding:3px}
+.mini-qtd button{width:28px;height:28px;border-radius:50%;border:0;background:rgba(217,165,33,.16);color:var(--ouro-claro);font-size:16px;font-weight:900;line-height:1}
+.mini-qtd span{min-width:24px;text-align:center;font-weight:800;font-size:14.5px}
+.vazio{color:var(--suave);text-align:center;padding:26px 10px;border:1px dashed var(--linha);border-radius:20px;line-height:1.6}
+.contas{margin-top:18px;border-top:1px solid var(--linha-suave);padding-top:16px}
+.contas .row{display:flex;justify-content:space-between;font-size:15px;color:var(--suave);padding:5px 0}
+.contas .row span:last-child{color:var(--texto)}
+.contas .row.grande{margin-top:10px;padding-top:14px;border-top:1px solid var(--linha-suave);align-items:baseline}
+.contas .row.grande span:first-child{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--apagado)}
+.contas .row.grande span:last-child{font-family:var(--serif);font-size:30px;color:var(--ouro2)}
+.folha label{display:block;font-weight:700;margin:16px 0 8px;font-size:14px;color:var(--suave)}
+.campo{width:100%;background:rgba(7,5,3,.72);color:var(--texto);border:1px solid var(--linha-suave);border-radius:16px;padding:16px;font-size:16px;font-family:inherit}
+.campo::placeholder{color:#6f6350}
+.campo:focus{outline:none;border-color:var(--ouro);box-shadow:0 0 0 3px rgba(217,165,33,.18)}
+.btn-localizar{width:100%;background:rgba(217,165,33,.1);color:var(--ouro-claro);border:1px dashed var(--linha);font-weight:800;padding:16px;border-radius:16px;font-size:15.5px;margin-top:4px}
+.btn-localizar:disabled{opacity:.55}
+.status-local{font-size:13.5px;color:var(--apagado);margin-top:9px;line-height:1.55}
+.status-local.ok{color:#6ee7a0;font-weight:700}
+.status-local.erro{color:#fca5a5}
+.pagamentos{display:flex;gap:9px}
+.pagamentos label{flex:1;margin:0;cursor:pointer}
+.pagamentos input{position:absolute;opacity:0;pointer-events:none}
+.pagamentos span{display:block;text-align:center;font-weight:800;font-size:14.5px;color:var(--suave);border:1px solid var(--linha-suave);border-radius:999px;padding:13px 6px;background:rgba(7,5,3,.6)}
+.pagamentos input:checked+span{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;border-color:transparent}
+.dica{font-size:13px;color:var(--apagado);margin:18px 2px 14px;line-height:1.6;text-align:center}
+.btn-enviar{width:100%;background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1c1300;border:0;font-weight:900;letter-spacing:.02em;padding:19px;border-radius:999px;font-size:17px;box-shadow:0 16px 36px rgba(217,165,33,.32)}
+.btn-enviar small{display:block;font-weight:700;font-size:12.5px;opacity:.75;margin-top:3px}
+@media(min-width:700px){
+ .modal{align-items:center;padding:22px}
+ .folha{border-radius:30px}
+ main,footer{max-width:920px}
+ .grade{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+ .card{margin-bottom:0}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<img class="fundo" src="img/hero.jpg" alt="Chapeiro da Degustê Burguer preparando smash burger na chapa">
+<div class="topo"><span class="marca">Degustê <b>Burguer</b></span><span class="aberto">Qui a dom · 18h–23h</span></div>
+<div class="hero-conteudo">
+<p class="eyebrow">Hamburgueria artesanal · Jaguaribe-CE</p>
+<h1>Prove do melhor<br><em>hambúrguer</em> artesanal</h1>
+<p class="slogan">Sabor em cada mordida!</p>
+<div class="info"><span>🕕 Quinta a domingo · 18h às 23h</span><span>📍 Em frente ao Parque de Exposição, na Rodoviária</span></div>
+<a class="btn btn-ouro" href="#cardapio">Ver o cardápio e pedir</a>
+<a class="btn btn-contorno" href="https://wa.me/5588996493367?text=Oi!%20Vim%20pelo%20site%20da%20Degust%C3%AA%20Burguer%20e%20quero%20fazer%20um%20pedido%20%F0%9F%8D%94">Pedir direto no WhatsApp</a>
+</div>
+</header>
+<main>
+<nav class="chips" aria-label="Categorias do cardápio">
+<a class="ativo" href="#cardapio">🍔 Lanches</a>
+<a href="#bebidas">🥤 Bebidas</a>
+<a href="#sobre">A casa</a>
+</nav>
+
+<section class="secao">
+<p class="eyebrow">Menu</p>
+<h2 id="cardapio">Nossos <em>lanches</em></h2>
+<div class="regua"></div>
+<p class="sub">Blend de 99g na chapa, pão brioche e molho da casa especial. Toque em fazer pedido e monte o seu.</p>
+<div class="grade" id="lanches"></div>
+</section>
+
+<section class="secao">
+<p class="eyebrow">Para acompanhar</p>
+<h2 id="bebidas">Bebidas <em>geladas</em></h2>
+<div class="regua"></div>
+<p class="sub">Geladinha, do jeito que o burger pede.</p>
+<div class="grade" id="bebidas-lista"></div>
+</section>
+
+<section class="sobre" id="sobre">
+<p class="eyebrow">A casa</p>
+<h2>A chapa <em>continua quente</em></h2>
+<p>A <strong>Degustê Burguer</strong> fica em frente ao Parque de Exposição, na Rodoviária de Jaguaribe, de <strong>quinta a domingo, das 18h às 23h</strong>. Burger artesanal feito na hora, com blend suculento e aquele molho da casa que só quem provou conhece.</p>
+</section>
+</main>
+<footer>
+<a class="btn btn-zap" href="https://wa.me/5588996493367?text=Oi!%20Vim%20pelo%20site%20da%20Degust%C3%AA%20Burguer%20e%20quero%20fazer%20um%20pedido%20%F0%9F%8D%94">💬 Pedir no WhatsApp · (88) 99649-3367</a>
+<a class="btn btn-insta" href="https://www.instagram.com/degusteburgerjaguaribe/" target="_blank" rel="noopener">📸 Instagram · @degusteburgerjaguaribe</a>
+<a class="btn btn-local" href="https://www.google.com/maps/search/?api=1&query=Parque+de+Exposi%C3%A7%C3%A3o+Rodovi%C3%A1ria+Jaguaribe+CE" target="_blank" rel="noopener">📍 Localização · Parque de Exposição, Rodoviária</a>
+<p class="rodape"><span class="marca">Degustê <b style="color:var(--ouro2);font-weight:400">Burguer</b></span><br>Jaguaribe-CE · Quinta a domingo, das 18h às 23h</p>
+</footer>
+
+<div class="barra" id="barra">
+<span class="sacola">🛍️<b id="sacola-n">0</b></span>
+<div class="total"><small id="itens">0 itens</small><b id="total">R$ 0,00</b></div>
+<button id="abrir" type="button">Ver carrinho →</button>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Carrinho e checkout">
+<div class="folha">
+<div class="puxador"></div>
+<div class="folha-topo">
+<div><p class="eyebrow">Checkout</p><h2>Seu <em>carrinho</em></h2></div>
+<button class="fechar" id="fechar" aria-label="Fechar">✕</button>
+</div>
+<div class="passos">
+<span class="passo ativo"><i>1</i> Resumo</span>
+<span class="passo ativo"><i>2</i> Entrega</span>
+</div>
+
+<section class="bloco">
+<p class="bloco-titulo">Resumo do pedido</p>
+<div id="resumo"></div>
+<div class="contas">
+<div class="row"><span>Subtotal</span><span id="subtotal">R$ 0,00</span></div>
+<div class="row"><span>Entrega</span><span>a combinar no WhatsApp</span></div>
+<div class="row grande"><span>Total</span><span id="total-checkout">R$ 0,00</span></div>
+</div>
+</section>
+
+<section class="bloco">
+<p class="bloco-titulo">Endereço de entrega</p>
+<label for="nome">Seu nome</label>
+<input class="campo" id="nome" placeholder="Como podemos chamar você?" autocomplete="name">
+<label>Localização</label>
+<button class="btn-localizar" id="localizar" type="button">📍 Usar minha localização</button>
+<p class="status-local" id="statusLocal">Toque para preencher a rua automaticamente, ou digite o endereço abaixo.</p>
+<input class="campo" id="endereco" placeholder="Rua, número, bairro" autocomplete="street-address" style="margin-top:10px">
+<label for="referencia">Referência (opcional)</label>
+<input class="campo" id="referencia" placeholder="Ex.: perto da praça, casa azul, portão preto">
+<label>Forma de pagamento (opcional)</label>
+<div class="pagamentos">
+<label><input type="radio" name="pagamento" value="Pix"><span>Pix</span></label>
+<label><input type="radio" name="pagamento" value="Cartão"><span>Cartão</span></label>
+<label><input type="radio" name="pagamento" value="Dinheiro"><span>Dinheiro</span></label>
+</div>
+<label for="obs">Observações do pedido (opcional)</label>
+<textarea class="campo" id="obs" rows="2" placeholder="Ex.: tirar cebola, ponto da carne..."></textarea>
+</section>
+
+<p class="dica">Ao continuar, o WhatsApp abre com o pedido já escrito: itens, total e endereço. É só revisar e enviar. Se for retirar no local, escreva “retirada” no endereço.</p>
+<button class="btn-enviar" id="enviar" type="button">Finalizar pelo WhatsApp →<small id="enviar-total"></small></button>
+</div>
+</div>
+
+<script>
+const ITENS=[
+ {id:'smash',cat:'lanches',tag:'Artesanal',nome:'Smash Burger',preco:18,img:'img/smash.jpg',desc:'Pão brioche, suculento blend 99g de carne, mussarela, maionese da casa e molho da casa especial.'},
+ {id:'duplo',cat:'lanches',tag:'Popular',nome:'Duplo Smash',preco:25,img:'img/duplo.jpg',desc:'Pão brioche, 2 suculentos blends 99g de carne, queijo cheddar, alface, tomate, maionese de bacon e molho da casa especial.'},
+ {id:'cheddar',cat:'lanches',tag:'Artesanal',nome:'De Cheddar',preco:20,img:'img/cheddar.jpg',desc:'Pão brioche, suculento blend 99g de carne, cheddar cremoso, bacon crocante e molho da casa especial.'},
+ {id:'triplo',cat:'lanches',tag:'Da casa',nome:'Triplo da Casa',preco:35,img:'img/triplo.jpg',desc:'Pão brioche, 3 suculentos blends 99g de carne, queijo cheddar, alface, tomate, bacon crocante, maionese da casa e molho da casa especial.'},
+ {id:'refri1l',cat:'bebidas-lista',tag:'Gelada',nome:'Refrigerante 1 litro',preco:12,img:'img/refri-1l-v2.jpg',desc:'Pra dividir com a galera (ou não).'},
+ {id:'refrilata',cat:'bebidas-lista',tag:'Gelada',nome:'Refrigerante lata',preco:6,img:'img/refri-lata.jpg',desc:'Geladinha, na medida do burger.'},
+ {id:'agua',cat:'bebidas-lista',tag:'Gelada',nome:'Água 500ml',preco:3,img:'img/agua.jpg',desc:'Mineral natural, 500ml.'}
+];
+const pedido={};
+const fmt=v=>'R$ '+v.toFixed(2).replace('.',',');
+function montar(){
+ for(const item of ITENS){
+  const el=document.createElement('article');el.className='card';
+  el.innerHTML='<div class="card-foto"><span class="tag">'+item.tag+'</span><img src="'+item.img+'" alt="'+item.nome+' da Degustê Burguer" loading="lazy"></div>'
+   +'<div class="card-corpo"><h3>'+item.nome+'</h3><p>'+item.desc+'</p>'
+   +'<div class="linha"><span class="preco"><small>R$</small> '+item.preco.toFixed(2).replace('.',',')+'</span>'
+   +'<button class="add" id="add-'+item.id+'" type="button">Fazer pedido</button>'
+   +'<div class="qtd" id="qtd-'+item.id+'"><button data-menos="'+item.id+'" aria-label="Diminuir">−</button><span id="n-'+item.id+'">0</span><button data-mais="'+item.id+'" aria-label="Aumentar">+</button></div>'
+   +'</div></div>';
+  document.getElementById(item.cat).appendChild(el);
+ }
+ document.querySelectorAll('.add').forEach(b=>b.onclick=()=>mudar(b.id.replace('add-',''),1));
+ document.querySelectorAll('[data-mais]').forEach(b=>b.onclick=()=>mudar(b.dataset.mais,1));
+ document.querySelectorAll('[data-menos]').forEach(b=>b.onclick=()=>mudar(b.dataset.menos,-1));
+}
+function mudar(id,d){
+ pedido[id]=Math.max(0,(pedido[id]||0)+d);
+ document.getElementById('n-'+id).textContent=pedido[id];
+ document.getElementById('add-'+id).style.display=pedido[id]?'none':'block';
+ document.getElementById('qtd-'+id).style.display=pedido[id]?'flex':'none';
+ atualizar();
+}
+function atualizar(){
+ let total=0,itens=0;const blocos=[];
+ for(const item of ITENS){
+  const q=pedido[item.id]||0;
+  if(!q)continue;
+  total+=q*item.preco;itens+=q;
+  blocos.push('<div class="item-carrinho"><img src="'+item.img+'" alt="">'
+   +'<div class="item-info"><b>'+item.nome+'</b><small>'+fmt(item.preco)+' cada</small></div>'
+   +'<div class="item-lado"><span class="valor">'+fmt(q*item.preco)+'</span>'
+   +'<span class="mini-qtd"><button type="button" data-c-menos="'+item.id+'" aria-label="Diminuir">−</button><span>'+q+'</span><button type="button" data-c-mais="'+item.id+'" aria-label="Aumentar">+</button></span>'
+   +'</div></div>');
+ }
+ document.getElementById('barra').classList.toggle('visivel',itens>0);
+ document.getElementById('itens').textContent=itens+(itens===1?' item':' itens');
+ document.getElementById('sacola-n').textContent=itens;
+ document.getElementById('total').textContent=fmt(total);
+ document.getElementById('resumo').innerHTML=blocos.length?blocos.join('')
+  :'<p class="vazio">Seu carrinho está vazio.<br>Volte ao cardápio e toque em “Fazer pedido”.</p>';
+ document.getElementById('subtotal').textContent=fmt(total);
+ document.getElementById('total-checkout').textContent=fmt(total);
+ document.getElementById('enviar-total').textContent=itens?itens+(itens===1?' item':' itens')+' · '+fmt(total):'';
+ document.querySelectorAll('[data-c-mais]').forEach(b=>b.onclick=()=>mudar(b.dataset.cMais,1));
+ document.querySelectorAll('[data-c-menos]').forEach(b=>b.onclick=()=>mudar(b.dataset.cMenos,-1));
+}
+
+const modal=document.getElementById('modal');
+document.getElementById('abrir').onclick=()=>{atualizar();modal.classList.add('aberto');document.body.style.overflow='hidden';};
+function fecharModal(){modal.classList.remove('aberto');document.body.style.overflow='';}
+document.getElementById('fechar').onclick=fecharModal;
+modal.addEventListener('click',e=>{if(e.target===modal)fecharModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')fecharModal();});
+
+let localizacaoTexto='';
+const btnLoc=document.getElementById('localizar'),statusLoc=document.getElementById('statusLocal');
+btnLoc.onclick=()=>{
+ if(!navigator.geolocation){
+  statusLoc.textContent='Seu aparelho não tem localização. Digite o endereço abaixo.';
+  statusLoc.className='status-local erro';return;
+ }
+ btnLoc.disabled=true;btnLoc.textContent='📍 Buscando sua localização...';
+ statusLoc.textContent='Permita o acesso à localização quando o aparelho perguntar.';
+ statusLoc.className='status-local';
+ navigator.geolocation.getCurrentPosition(async pos=>{
+  const lat=pos.coords.latitude,lon=pos.coords.longitude;
+  try{
+   const r=await fetch('https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat='+lat+'&lon='+lon+'&accept-language=pt-BR');
+   const d=await r.json();const a=d.address||{};
+   const rua=a.road||a.pedestrian||a.footway||'';
+   const numero=a.house_number||'';
+   const bairro=a.suburb||a.neighbourhood||a.quarter||'';
+   const cidade=a.city||a.town||a.village||a.municipality||'';
+   const partes=[rua+(numero?', '+numero:''),bairro,cidade].filter(Boolean);
+   localizacaoTexto=partes.join(', ');
+   if(localizacaoTexto){
+    document.getElementById('endereco').value=localizacaoTexto;
+    statusLoc.textContent='✅ Localização encontrada: '+localizacaoTexto+'. Confira o número da casa e ajuste se precisar.';
+    statusLoc.className='status-local ok';
+   }else{throw new Error('sem rua');}
+  }catch(e){
+   localizacaoTexto='';
+   statusLoc.textContent='Achei sua posição, mas não consegui o nome da rua. Digite rua, número e bairro abaixo.';
+   statusLoc.className='status-local erro';
+  }
+  btnLoc.disabled=false;btnLoc.textContent='📍 Usar minha localização';
+ },err=>{
+  btnLoc.disabled=false;btnLoc.textContent='📍 Usar minha localização';
+  statusLoc.textContent=err.code===1
+   ?'Localização não permitida. Sem problema: digite rua, número e bairro abaixo.'
+   :'Não consegui pegar sua localização agora. Digite o endereço abaixo.';
+  statusLoc.className='status-local erro';
+ },{enableHighAccuracy:true,timeout:12000,maximumAge:60000});
+};
+
+document.getElementById('enviar').onclick=()=>{
+ let total=0;const linhas=[];
+ for(const item of ITENS){const q=pedido[item.id]||0;if(q){total+=q*item.preco;linhas.push('• '+q+'x '+item.nome+' — '+fmt(q*item.preco));}}
+ if(!linhas.length){alert('Adicione pelo menos um item ao pedido.');return;}
+ const nome=document.getElementById('nome').value.trim();
+ const endereco=document.getElementById('endereco').value.trim();
+ const referencia=document.getElementById('referencia').value.trim();
+ const obs=document.getElementById('obs').value.trim();
+ const pag=document.querySelector('input[name="pagamento"]:checked');
+ if(!nome){alert('Informe seu nome.');document.getElementById('nome').focus();return;}
+ if(!endereco){alert('Informe o endereço de entrega, ou toque em "Usar minha localização".');document.getElementById('endereco').focus();return;}
+ let msg='Oi, Degustê Burguer! 🍔 Quero fazer um pedido pelo site:\n\n'+linhas.join('\n')+'\n\nTotal: '+fmt(total);
+ msg+='\nNome: '+nome;
+ msg+='\nEndereço: '+endereco;
+ if(referencia)msg+='\nReferência: '+referencia;
+ if(pag)msg+='\nPagamento: '+pag.value;
+ if(obs)msg+='\nObservação: '+obs;
+ msg+='\n\nPode confirmar meu pedido?';
+ window.open('https://wa.me/5588996493367?text='+encodeURIComponent(msg),'_blank');
+};
+montar();
+atualizar();
+</script>
+</body>
+</html>
